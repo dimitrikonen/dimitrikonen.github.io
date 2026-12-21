@@ -13,7 +13,7 @@ author_profile: true
 <div class="pub">
   <div class="pub-num"><a href="https://arxiv.org/abs/2607.04375">[11]</a></div>
   <div>
-    <a class="pub-title" href="https://arxiv.org/abs/2607.04375">Spatial depth characterizes probability measures</a>, <span class="pub-authors">with Alberto Gonzáles-Sanz</span> <span class="pub-authors">(2026, 25 pp.)</span>
+    <a class="pub-title" href="https://arxiv.org/abs/2607.04375">Spatial depth characterizes probability measures</a>, <span class="pub-authors">with Alberto González-Sanz</span> <span class="pub-authors">(2026, 25 pp.)</span>
     <div class="pub-venue">Submitted</div>
     <div class="pub-links"><a href="https://arxiv.org/abs/2607.04375">arXiv</a></div>
   </div>
@@ -87,7 +87,7 @@ author_profile: true
   <div>
     <a class="pub-title" href="{{ base_path }}/files/konen-2025-bernoulli.pdf">PDE characterization of geometric distribution functions and quantiles</a>, <span class="pub-authors">(2025, 28 pp.)</span>
     <div class="pub-venue">Bernoulli 31 (3), 2077–2104</div>
-    <div class="pub-links"><a href="{{ base_path }}/files/konen-2025-bernoulli.pdf">PDF</a> <a href="https://drive.google.com/file/d/1TJzsVzgC0T3CmG5ycePyHe2B1aPOrkha/view?usp=drive_link">Supplement</a><span class="pp">36 pp.</span></div>
+    <div class="pub-links"><a href="{{ base_path }}/files/konen-2025-bernoulli.pdf">PDF</a> <a href="{{ base_path }}/files/konen-2025-bernoulli-supplement.pdf">Supplement</a><span class="pp">36 pp.</span></div>
   </div>
 </div>
 

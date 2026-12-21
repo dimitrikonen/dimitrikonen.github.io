@@ -199,10 +199,8 @@ a.pub-title:hover { color: var(--dk-link) !important; text-decoration: underline
 .cv-table td.where { color: var(--dk-muted) !important; font-style: italic; width: 40%; }
 .cv-table thead { display: none; }
 
-/* ---------- Footer ---------- */
-.page__footer { position: static !important; margin-top: 3em; background: #f7f6f2 !important; border-top: 1px solid var(--dk-rule) !important; color: var(--dk-faint) !important; }
-.page__footer a, .page__footer-copyright { color: var(--dk-faint) !important; font-family: "Inter", sans-serif; font-size: 0.8rem; }
-.page__footer-follow { display: none; }
+/* ---------- Footer (hidden) ---------- */
+.page__footer { display: none !important; }
 
 /* ---------- Small screens ---------- */
 @media (max-width: 600px) {

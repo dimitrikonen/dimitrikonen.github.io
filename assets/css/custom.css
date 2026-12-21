@@ -33,6 +33,7 @@ html[data-theme="dark"] {
 }
 
 html, body {
+  padding-bottom: 0 !important;
   background: var(--dk-bg) !important;
   color: var(--dk-text) !important;
 }
@@ -70,6 +71,7 @@ body {
 }
 .greedy-nav .visible-links a::before { background: var(--dk-accent) !important; height: 2px !important; }
 .masthead__menu-item.selected a { color: var(--dk-accent) !important; }
+.masthead__menu-item--lg a::before { display: none !important; }
 #theme-toggle { display: none !important; }
 .greedy-nav__toggle .navicon,
 .greedy-nav__toggle .navicon::before,
@@ -181,22 +183,24 @@ a.pub-title:hover { color: var(--dk-link) !important; text-decoration: underline
 .pub-links .pp { font-family: "Inter", sans-serif; font-size: 0.75rem; color: var(--dk-faint); margin-right: 0.6em; }
 
 /* ---------- CV and teaching tables ---------- */
-.cv-table { width: 100%; border-collapse: collapse; margin: 0.4em 0 1em; display: table; font-size: 1rem; }
+.cv-table { width: 100%; border-collapse: collapse; margin: 0.4em 0 1em; display: table; font-size: 1rem; border: none !important; font-family: "Source Serif 4", Georgia, serif !important; }
+.cv-table tbody, .cv-table tr { border: none !important; background: transparent !important; }
+.cv-table td { font-family: "Source Serif 4", Georgia, serif !important; font-size: 1rem !important; line-height: 1.5; color: var(--dk-text); }
 .cv-table td { border: none !important; border-bottom: 1px solid var(--dk-rule) !important; padding: 0.55em 0.6em 0.55em 0 !important; vertical-align: top; background: transparent !important; }
 .cv-table tr:last-child td { border-bottom: none !important; }
 .cv-table td.when {
   width: 9.5em;
   white-space: nowrap;
-  font-family: "Inter", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
-  font-size: 0.85rem;
+  font-family: "Inter", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif !important;
+  font-size: 0.85rem !important;
   color: var(--dk-muted);
   padding-top: 0.7em !important;
 }
-.cv-table td.where { color: var(--dk-muted); font-style: italic; }
+.cv-table td.where { color: var(--dk-muted) !important; font-style: italic; width: 40%; }
 .cv-table thead { display: none; }
 
 /* ---------- Footer ---------- */
-.page__footer { background: #f7f6f2 !important; border-top: 1px solid var(--dk-rule) !important; color: var(--dk-faint) !important; }
+.page__footer { position: static !important; margin-top: 3em; background: #f7f6f2 !important; border-top: 1px solid var(--dk-rule) !important; color: var(--dk-faint) !important; }
 .page__footer a, .page__footer-copyright { color: var(--dk-faint) !important; font-family: "Inter", sans-serif; font-size: 0.8rem; }
 .page__footer-follow { display: none; }
 

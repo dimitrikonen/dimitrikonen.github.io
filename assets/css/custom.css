@@ -182,6 +182,22 @@ a.pub-title:hover { color: var(--dk-link) !important; text-decoration: underline
 .pub-links a:hover { background: var(--dk-accent); border-color: var(--dk-accent); color: #fff !important; }
 .pub-links .pp { font-family: "Inter", sans-serif; font-size: 0.75rem; color: var(--dk-faint); margin-right: 0.6em; }
 
+.pub-abstract { margin-top: 0.3em; }
+.pub-abstract summary {
+  display: inline-block;
+  cursor: pointer;
+  font-family: "Inter", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--dk-link);
+}
+.pub-abstract summary::-webkit-details-marker { display: none; }
+.pub-abstract summary::before { content: "+"; display: inline-block; width: 1em; }
+.pub-abstract[open] summary::before { content: "−"; }
+.pub-abstract summary:hover { color: var(--dk-link-hover); }
+.archive .pub-abstract p { font-size: 0.94rem !important; line-height: 1.55; margin: 0.4em 0 0.2em; }
+.pub-abstract sub, .pub-abstract sup { line-height: 0; }
+
 /* ---------- CV and teaching tables ---------- */
 .cv-table { width: 100%; border-collapse: collapse; margin: 0.4em 0 1em; display: table; font-size: 1rem; border: none !important; font-family: "Source Serif 4", Georgia, serif !important; }
 .cv-table tbody, .cv-table tr { border: none !important; background: transparent !important; }
@@ -205,6 +221,11 @@ a.pub-title:hover { color: var(--dk-link) !important; text-decoration: underline
 /* ---------- Small screens ---------- */
 @media (max-width: 600px) {
   .pub { grid-template-columns: 2.6em 1fr; }
-  .cv-table td.when { width: 6.5em; white-space: normal; }
+  /* one entry per block: date, then text, then place */
+  .cv-table, .cv-table tbody, .cv-table tr, .cv-table td { display: block; }
+  .cv-table tr { border-bottom: 1px solid var(--dk-rule) !important; padding: 0.7em 0; }
+  .cv-table tr:last-child { border-bottom: none !important; }
+  .cv-table td, .cv-table td.when, .cv-table td.where { width: auto; border: none !important; padding: 0 !important; }
+  .cv-table td.where:empty { display: none; }
   .author__avatar img { max-width: 120px !important; }
 }

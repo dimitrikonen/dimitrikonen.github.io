@@ -34,11 +34,11 @@ author:
 
   # Academic websites
   academia         : # URL
-  arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : # URL of your Google Scholar profile
+  arxiv            : "https://arxiv.org/search/?searchtype=author&query=Konen%2C+Dimitri"
+  googlescholar    : "https://scholar.google.com/citations?user=wOmERXYAAAAJ&hl=en"
   inspire-hep      : # URL
   impactstory      : # URL
-  orcid            : # URL
+  orcid            : "https://orcid.org/0000-0003-4007-9668"
   semantic         : # URL
   ssrn             : # URL
   pubmed           : # URL

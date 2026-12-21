@@ -40,4 +40,4 @@ redirect_from:
 
 ## Referee reports for peer-reviewed journals (26)
 
-Annals of Statistics (3), Journal of the Royal Statistical Society B (1), Journal of the London Mathematical Society (1), Bernoulli Journal (8), SIAM Journal of Uncertainty Quantification (1), SIAM Journal on Mathematics of Data Science (1), Journal of the American Statistical Association (4), Journal of Multivariate Analysis (1), Electronic Journal of Statistics (2), Computational Statistics and Data Analysis (2), Journal of Statistical Planning and Inference (2)
+Annals of Statistics (3), Journal of the Royal Statistical Society B (1), Journal of the London Mathematical Society (1), Bernoulli (8), SIAM/ASA Journal on Uncertainty Quantification (1), SIAM Journal on Mathematics of Data Science (1), Journal of the American Statistical Association (4), Journal of Multivariate Analysis (1), Electronic Journal of Statistics (2), Computational Statistics and Data Analysis (2), Journal of Statistical Planning and Inference (2)

@@ -1,24 +1,23 @@
 ---
 permalink: /
-title: "Dimitri Konen"
+title: "Home"
+hide_title: true
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
 
-I am a Research Associate at the [Université libre de Bruxelles](https://www.ulb.be) (ULB), Brussels.
+I am a Research Associate at Université Libre de Bruxelles (ULB) in Brussels. Until August 2026, I was a Research Associate at the University of Cambridge in the group of Richard Nickl, and a Research Associate at Queens' College, Cambridge. Previously, I was a Research Fellow at the University of Warwick. I did my PhD at Université Libre de Bruxelles thanks to an Aspirant Research Fellowship from the F.R.S-FNRS under the supervision of Davy Paindaveine.
 
-Until August 2026, I was a Research Associate at the University of Cambridge, in Richard Nickl's group, and at Queens' College. Before that, I was a Research Fellow at the University of Warwick. I obtained my PhD from ULB under the supervision of Davy Paindaveine, funded by an F.R.S.-FNRS Aspirant Research Fellowship.
+My current interests focus on
 
-Research interests
-======
-* Statistical foundations of machine learning in data assimilation
-* Inference in nonlinear dynamical systems
+* statistical foundations of machine learning methods in data assimilation
+* inference in nonlinear dynamical systems
 * Bayesian nonparametrics
-* Statistical and PDE aspects of nonlinear inverse problems
-* Quantiles, distribution functions and depth concepts for multivariate and infinite-dimensional data
+* statistical and PDE aspects of nonlinear inverse problems
+* quantiles, cdfs and depth concepts for multivariate and infinite-dimensional data
 
-Contact
-======
+### E-mail
+
 [dimitri.konen@ulb.be](mailto:dimitri.konen@ulb.be)

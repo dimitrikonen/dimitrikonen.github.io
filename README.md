@@ -17,4 +17,8 @@ Open a file below, click the pencil icon, edit, then click **Commit changes**. T
 
 **Adding a PDF or zip:** open the `files` folder, click **Add file → Upload files**, then link to it as `/files/your-file.pdf`.
 
-**Adding a photo:** upload it to `images/` (e.g. `profile.jpg`) and set `avatar : "profile.jpg"` in `_config.yml`.
+**Adding a paper:** in `_pages/publications.md`, copy one `<div class="pub"> … </div>` block, paste it at the top and change the number, title, links and journal.
+
+**Changing the photo:** replace `images/profile.jpg` (keep the same name).
+
+**Changing colours and fonts:** edit the few colour codes at the top of `assets/css/custom.css`.

@@ -23,12 +23,12 @@ repository               : "dimitrikonen/dimitrikonen.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : # e.g. "profile.jpg" (put the photo in the images/ folder)
+  avatar           : "profile.jpg"
   name             : "Dimitri Konen"
   pronouns         : # example: "she/her"  
-  bio              : "Research Associate, Université libre de Bruxelles"
+  bio              : "Research Associate, Université Libre de Bruxelles"
   location         : "Brussels, Belgium"
-  employer         : "Université libre de Bruxelles"
+  employer         : 
   uri              : # URL
   email            : "dimitri.konen@ulb.be" 
 

@@ -1,5 +1,8 @@
 # Links shown in the top menu, in this order.
 main:
+  - title: "Home"
+    url: /
+
   - title: "Publications"
     url: /publications/
 

@@ -1,0 +1,208 @@
+/* ==========================================================================
+   Custom look for Dimitri Konen's site
+   Loaded after the theme's own CSS, so everything here wins.
+   Change the colours in the :root block below.
+   ========================================================================== */
+
+:root,
+html[data-theme="dark"] {
+  --dk-bg: #ffffff;
+  --dk-text: #22252a;
+  --dk-muted: #5f6670;
+  --dk-faint: #8a9099;
+  --dk-rule: #e6e3dc;
+  --dk-accent: #1f3a63;       /* deep navy: names, headings, selected menu */
+  --dk-link: #1d5a9e;         /* links */
+  --dk-link-hover: #a8462a;   /* warm brick on hover */
+  --dk-chip-bg: #f3f1ec;
+  --dk-chip-border: #e2ded4;
+
+  /* feed the theme's own variables so every component follows */
+  --global-bg-color: var(--dk-bg);
+  --global-text-color: var(--dk-text);
+  --global-text-color-light: var(--dk-muted);
+  --global-border-color: var(--dk-rule);
+  --global-link-color: var(--dk-link);
+  --global-link-color-hover: var(--dk-link-hover);
+  --global-link-color-visited: var(--dk-link);
+  --global-masthead-link-color: var(--dk-text);
+  --global-masthead-link-color-hover: var(--dk-accent);
+  --global-footer-bg-color: #f7f6f2;
+  --global-base-color: var(--dk-accent);
+  color-scheme: light;
+}
+
+html, body {
+  background: var(--dk-bg) !important;
+  color: var(--dk-text) !important;
+}
+
+body {
+  font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- Top bar ---------- */
+.masthead {
+  background: var(--dk-bg) !important;
+  border-bottom: 1px solid var(--dk-rule) !important;
+  box-shadow: none !important;
+}
+.masthead__inner-wrap { padding-top: 1.1em; padding-bottom: 1.1em; }
+.greedy-nav, .greedy-nav .visible-links, .greedy-nav .hidden-links { background: transparent !important; }
+.greedy-nav a, .masthead__menu-item a {
+  font-family: "Inter", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--dk-muted) !important;
+  letter-spacing: 0.01em;
+  text-decoration: none !important;
+}
+.greedy-nav a:hover { color: var(--dk-accent) !important; }
+.masthead__menu-item--lg a {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 1.35rem !important;
+  font-weight: 600 !important;
+  color: var(--dk-accent) !important;
+  letter-spacing: 0;
+}
+.greedy-nav .visible-links a::before { background: var(--dk-accent) !important; height: 2px !important; }
+.masthead__menu-item.selected a { color: var(--dk-accent) !important; }
+#theme-toggle { display: none !important; }
+.greedy-nav__toggle .navicon,
+.greedy-nav__toggle .navicon::before,
+.greedy-nav__toggle .navicon::after { background: var(--dk-accent) !important; }
+
+/* ---------- Sidebar ---------- */
+.sidebar { opacity: 1 !important; }
+.author__avatar img {
+  max-width: 220px !important;
+  width: 100%;
+  border-radius: 10px !important;
+  border: none !important;
+  padding: 0 !important;
+  box-shadow: 0 6px 18px rgba(31, 58, 99, 0.14);
+}
+.author__name {
+  font-family: "Source Serif 4", Georgia, serif !important;
+  font-size: 1.3rem !important;
+  font-weight: 600;
+  color: var(--dk-accent) !important;
+  margin-top: 0.9em !important;
+}
+.author__bio, .author__urls, .author__urls li, .author__urls a {
+  font-family: "Inter", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 0.86rem !important;
+  color: var(--dk-muted) !important;
+}
+.author__urls a:hover { color: var(--dk-link-hover) !important; }
+.author__urls-wrapper .btn { border-color: var(--dk-rule) !important; color: var(--dk-accent) !important; background: var(--dk-bg) !important; }
+.author__urls { background: var(--dk-bg) !important; border-color: var(--dk-rule) !important; }
+
+/* ---------- Page text ---------- */
+.page__title, .archive h1.page__title {
+  font-family: "Source Serif 4", Georgia, serif !important;
+  font-weight: 600;
+  font-size: 2rem !important;
+  color: var(--dk-accent) !important;
+  margin-bottom: 0.8em !important;
+}
+.page__content h1, .page__content h2, .archive h2 {
+  font-family: "Source Serif 4", Georgia, serif !important;
+  font-weight: 600;
+  font-size: 1.35rem !important;
+  color: var(--dk-accent) !important;
+  border-bottom: 1px solid var(--dk-rule) !important;
+  padding-bottom: 0.3em;
+  margin-top: 1.8em !important;
+}
+.page__content h3, .archive h3 {
+  font-family: "Inter", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 0.95rem !important;
+  font-weight: 600;
+  color: var(--dk-muted) !important;
+  margin: 1.3em 0 0.4em !important;
+}
+.page__content p, .page__content li, .archive p, .archive li {
+  font-size: 1.02rem !important;
+  color: var(--dk-text) !important;
+}
+.page__content ul, .archive ul { padding-left: 1.2em; }
+.page__content li, .archive li { margin-bottom: 0.35em; }
+a { color: var(--dk-link); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+a:hover { color: var(--dk-link-hover) !important; }
+
+/* ---------- Publications ---------- */
+.pub {
+  display: grid;
+  grid-template-columns: 3.2em 1fr;
+  gap: 0 0.6em;
+  padding: 1em 0;
+  border-bottom: 1px solid var(--dk-rule);
+}
+.pub:last-child { border-bottom: none; }
+.pub-num {
+  font-family: "Inter", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--dk-faint);
+  padding-top: 0.15em;
+}
+.pub-num a { color: var(--dk-faint) !important; text-decoration: none; }
+.pub-num a:hover { color: var(--dk-link-hover) !important; }
+.pub-title { font-weight: 600; color: var(--dk-text); }
+a.pub-title { color: var(--dk-text) !important; text-decoration: none; }
+a.pub-title:hover { color: var(--dk-link) !important; text-decoration: underline; }
+.pub-authors { color: var(--dk-muted); }
+.pub-venue {
+  font-style: italic;
+  color: var(--dk-muted);
+  margin-top: 0.15em;
+}
+.pub-links { margin-top: 0.45em; }
+.pub-links a {
+  display: inline-block;
+  font-family: "Inter", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  text-decoration: none !important;
+  color: var(--dk-accent) !important;
+  background: var(--dk-chip-bg);
+  border: 1px solid var(--dk-chip-border);
+  border-radius: 999px;
+  padding: 0.18em 0.8em;
+  margin: 0 0.35em 0.3em 0;
+}
+.pub-links a:hover { background: var(--dk-accent); border-color: var(--dk-accent); color: #fff !important; }
+.pub-links .pp { font-family: "Inter", sans-serif; font-size: 0.75rem; color: var(--dk-faint); margin-right: 0.6em; }
+
+/* ---------- CV and teaching tables ---------- */
+.cv-table { width: 100%; border-collapse: collapse; margin: 0.4em 0 1em; display: table; font-size: 1rem; }
+.cv-table td { border: none !important; border-bottom: 1px solid var(--dk-rule) !important; padding: 0.55em 0.6em 0.55em 0 !important; vertical-align: top; background: transparent !important; }
+.cv-table tr:last-child td { border-bottom: none !important; }
+.cv-table td.when {
+  width: 9.5em;
+  white-space: nowrap;
+  font-family: "Inter", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 0.85rem;
+  color: var(--dk-muted);
+  padding-top: 0.7em !important;
+}
+.cv-table td.where { color: var(--dk-muted); font-style: italic; }
+.cv-table thead { display: none; }
+
+/* ---------- Footer ---------- */
+.page__footer { background: #f7f6f2 !important; border-top: 1px solid var(--dk-rule) !important; color: var(--dk-faint) !important; }
+.page__footer a, .page__footer-copyright { color: var(--dk-faint) !important; font-family: "Inter", sans-serif; font-size: 0.8rem; }
+.page__footer-follow { display: none; }
+
+/* ---------- Small screens ---------- */
+@media (max-width: 600px) {
+  .pub { grid-template-columns: 2.6em 1fr; }
+  .cv-table td.when { width: 6.5em; white-space: normal; }
+  .author__avatar img { max-width: 120px !important; }
+}

@@ -7,31 +7,37 @@ redirect_from:
   - /resume
 ---
 
-[Full CV (PDF)](https://drive.google.com/file/d/15mJp1hve7BmkaXa7kuemA99rwdJY_wZe/view?usp=drive_link)
+[Full resume](https://drive.google.com/file/d/1pSh1rzmKcRafjQJ-g7G1vgOgy3Q-_j42/view?usp=sharing) (last updated 30 September 2026)
 
-Positions
-======
-* **09/2026–present:** Teaching Assistant, Université libre de Bruxelles (Solvay Business School)
-* **09/2024–08/2026:** Research Associate (postdoc), University of Cambridge, Pure Mathematics and Mathematical Statistics
-* **09/2023–08/2024:** CRiSM Research Fellow (postdoc, three-year fellowship), University of Warwick, Statistics
-* **09/2022–08/2023:** Invited Lecturer, Université de Namur, Mathematics
-* **10/2020–08/2023:** F.R.S.-FNRS Research Fellow (PhD, four-year fellowship), Université libre de Bruxelles, Mathematics
+## Positions
 
-Education
-======
-* **10/2020–12/2022:** PhD in Science, Université libre de Bruxelles
-* **06/2020:** MSc in Statistics, Université libre de Bruxelles
-* **06/2018:** BSc in Mathematics, Université libre de Bruxelles
-* **06/2014:** Secondary degree, Collège Saint-Michel, Brussels
+<table class="cv-table">
+<tr><td class="when">09/2026 – Present</td><td>Research Associate, Postdoc</td><td class="where">Université Libre de Bruxelles, Solvay Business School of Economics and Management</td></tr>
+<tr><td class="when">09/2024 – 08/2026</td><td>Research Associate, Postdoc</td><td class="where">University of Cambridge, Department of Pure Mathematics and Mathematical Statistics</td></tr>
+<tr><td class="when">09/2023 – 08/2024</td><td>CRiSM Research Fellow, Postdoc (3 years fellowship)</td><td class="where">University of Warwick, Department of Statistics</td></tr>
+<tr><td class="when">09/2022 – 08/2023</td><td>Invited Lecturer</td><td class="where">Université de Namur, Department of Mathematics</td></tr>
+<tr><td class="when">10/2020 – 08/2023</td><td>FNRS Research Fellow, PhD (4 years fellowship)</td><td class="where">Université Libre de Bruxelles, Department of Mathematics</td></tr>
+</table>
 
-Grants and awards
-======
-* **2023:** Antonella Karlson Prize, best PhD thesis across several science fields (Belgium)
-* **2023–2026:** CRiSM Research Fellowship, University of Warwick
-* **2022:** Olbrechts-Tyteca Prize, best PhD thesis in statistics and related fields, Université libre de Bruxelles
-* **2020–2024:** F.R.S.-FNRS Aspirant Research Fellowship
-* **2018:** Ruth and Joe Gani Prize, best bachelor student in statistics and probability, Université libre de Bruxelles
+## Education
 
-Peer review
-======
-26 referee reports for journals, including *Annals of Statistics* (3), *Bernoulli* (8) and *Journal of the American Statistical Association* (4).
+<table class="cv-table">
+<tr><td class="when">10/2020 – 12/2022</td><td>PhD in Science</td><td class="where">Université Libre de Bruxelles</td></tr>
+<tr><td class="when">06/2020</td><td>Master of Science in Statistics</td><td class="where">Université Libre de Bruxelles</td></tr>
+<tr><td class="when">06/2018</td><td>Bachelor of Science in Mathematics</td><td class="where">Université Libre de Bruxelles</td></tr>
+<tr><td class="when">06/2014</td><td>Secondary degree</td><td class="where">Collège Saint-Michel, Bruxelles</td></tr>
+</table>
+
+## Grants & Awards
+
+<table class="cv-table">
+<tr><td class="when">2023</td><td>Antonella Karlson Prize, best PhD thesis across chemistry, physics, mathematics, computer sciences, and applied sciences</td><td class="where">Belgium</td></tr>
+<tr><td class="when">2023 – 2026</td><td>CRiSM Research Fellowship</td><td class="where">University of Warwick</td></tr>
+<tr><td class="when">2022</td><td>Olbrechts-Tyteca Prize, best PhD thesis across statistics, probability, operational research, and actuarial sciences</td><td class="where">Université Libre de Bruxelles</td></tr>
+<tr><td class="when">2020 – 2024</td><td>F.R.S.-FNRS Aspirant Research Fellowship</td><td class="where"></td></tr>
+<tr><td class="when">2018</td><td>Ruth and Joe Gani Prize, best bachelor student in the statistics and probability courses</td><td class="where">Université Libre de Bruxelles</td></tr>
+</table>
+
+## Referee reports for peer-reviewed journals (26)
+
+Annals of Statistics (3), Journal of the Royal Statistical Society B (1), Journal of the London Mathematical Society (1), Bernoulli Journal (8), SIAM Journal of Uncertainty Quantification (1), SIAM Journal on Mathematics of Data Science (1), Journal of the American Statistical Association (4), Journal of Multivariate Analysis (1), Electronic Journal of Statistics (2), Computational Statistics and Data Analysis (2), Journal of Statistical Planning and Inference (2)

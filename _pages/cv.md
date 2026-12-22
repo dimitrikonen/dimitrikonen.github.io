@@ -15,7 +15,7 @@ redirect_from:
 ## Positions
 
 <table class="cv-table">
-<tr><td class="when">09/2026 – Present</td><td>Research Associate, Postdoc</td><td class="where">Université Libre de Bruxelles, Solvay Brussels School of Economics and Management</td></tr>
+<tr><td class="when">09/2026 – Present</td><td>Teaching Assistant</td><td class="where">Université Libre de Bruxelles, Solvay Brussels School of Economics and Management</td></tr>
 <tr><td class="when">09/2024 – 08/2026</td><td>Research Associate, Postdoc</td><td class="where">University of Cambridge, Department of Pure Mathematics and Mathematical Statistics</td></tr>
 <tr><td class="when">09/2024 – 08/2026</td><td>Research Associate</td><td class="where">Queens' College, Cambridge</td></tr>
 <tr><td class="when">09/2023 – 08/2024</td><td>CRiSM Research Fellow, Postdoc (3 years fellowship)</td><td class="where">University of Warwick, Department of Statistics</td></tr>

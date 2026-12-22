@@ -1,6 +1,8 @@
 ---
 permalink: /
 title: "Home"
+seo_title: "Dimitri Konen - Mathematical statistics, Université Libre de Bruxelles"
+description: "Personal website of Dimitri Konen, Research Associate in mathematical statistics at Université Libre de Bruxelles (ULB): publications, teaching and CV."
 hide_title: true
 author_profile: true
 banner: home

@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "CV"
+description: "Curriculum vitae of Dimitri Konen: positions, education, grants and awards."
 permalink: /cv/
 author_profile: true
 banner: cv

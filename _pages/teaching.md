@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "Teaching"
+description: "Teaching of Dimitri Konen: lecture notes, exercise sheets with solutions, and courses taught."
 permalink: /teaching/
 author_profile: true
 banner: teaching

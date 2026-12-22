@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "Scientific publications"
+description: "Scientific publications of Dimitri Konen in mathematical statistics, with links to the papers, code and supplements."
 permalink: /publications/
 author_profile: true
 banner: publications

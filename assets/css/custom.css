@@ -265,6 +265,17 @@ a.pub-title:hover { color: var(--dk-link) !important; text-decoration: underline
 .cv-table td.where { color: var(--dk-muted) !important; font-style: italic; width: 40%; }
 .cv-table thead { display: none; }
 
+/* ---------- Changing page: menu and sidebar stay still, only the content fades ---------- */
+@view-transition { navigation: auto; }
+.masthead { view-transition-name: site-menu; }
+.sidebar { view-transition-name: site-sidebar; }
+::view-transition-group(site-menu) { z-index: 2; }
+::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation-duration: 0.18s; }
+::view-transition-old(site-menu), ::view-transition-old(site-sidebar) { display: none; }
+::view-transition-new(site-menu), ::view-transition-new(site-sidebar) { animation: none; }
+.masthead, .greedy-nav, #main { animation: none !important; }
+@media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
+
 /* ---------- Footer (hidden) ---------- */
 .page__footer { display: none !important; }
 

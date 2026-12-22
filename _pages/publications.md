@@ -3,6 +3,8 @@ layout: archive
 title: "Scientific publications"
 permalink: /publications/
 author_profile: true
+banner: publications
+banner_alt: "Contours of multivariate spatial quantiles around a cloud of data points"
 ---
 
 {% include base_path %}

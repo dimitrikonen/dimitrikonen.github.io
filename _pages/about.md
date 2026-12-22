@@ -3,6 +3,8 @@ permalink: /
 title: "Home"
 hide_title: true
 author_profile: true
+banner: home
+banner_alt: "Vorticity of a simulated two-dimensional fluid flow, with a few observation points"
 redirect_from:
   - /about/
   - /about.html

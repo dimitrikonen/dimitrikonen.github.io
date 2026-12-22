@@ -3,6 +3,8 @@ layout: archive
 title: "Teaching"
 permalink: /teaching/
 author_profile: true
+banner: teaching
+banner_alt: "Random curves drawn from a Gaussian process passing through observed points"
 ---
 
 {% include base_path %}

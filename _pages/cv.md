@@ -3,6 +3,8 @@ layout: archive
 title: "CV"
 permalink: /cv/
 author_profile: true
+banner: cv
+banner_alt: "One highlighted path, with stops along the way, among the many trajectories of a flow"
 redirect_from:
   - /resume
 ---

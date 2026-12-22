@@ -45,6 +45,7 @@ layout: default
       {% endunless %}
 
       <section class="page__content" itemprop="text">
+        {% include banner.html %}
         {{ content }}
 
         {% include /components/citations.html

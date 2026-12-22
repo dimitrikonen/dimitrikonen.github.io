@@ -1,0 +1,6 @@
+{% if page.banner %}
+<div class="page-banner">
+  <img class="page-banner__light" src="{{ base_path }}/images/banners/{{ page.banner }}-light.webp" alt="{{ page.banner_alt | escape }}" width="1800" height="520">
+  <img class="page-banner__dark" src="{{ base_path }}/images/banners/{{ page.banner }}-dark.webp" alt="{{ page.banner_alt | escape }}" width="1800" height="520" loading="lazy">
+</div>
+{% endif %}

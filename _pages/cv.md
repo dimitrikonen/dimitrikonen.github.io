@@ -4,7 +4,7 @@ title: "CV"
 permalink: /cv/
 author_profile: true
 banner: cv
-banner_alt: "One highlighted path, with stops along the way, among the many trajectories of a flow"
+banner_alt: "A branching tree with one path highlighted from the root to a leaf"
 redirect_from:
   - /resume
 ---

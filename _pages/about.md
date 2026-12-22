@@ -4,7 +4,7 @@ title: "Home"
 hide_title: true
 author_profile: true
 banner: home
-banner_alt: "Vorticity of a simulated two-dimensional fluid flow, with a few observation points"
+banner_alt: "Trajectories drawn onto the Lorenz attractor"
 redirect_from:
   - /about/
   - /about.html

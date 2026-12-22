@@ -4,7 +4,7 @@ title: "Scientific publications"
 permalink: /publications/
 author_profile: true
 banner: publications
-banner_alt: "Contours of multivariate spatial quantiles around a cloud of data points"
+banner_alt: "Vorticity of a simulated two-dimensional fluid flow, with a few observation points"
 ---
 
 {% include base_path %}

@@ -16,6 +16,7 @@ author_profile: true
   <div>
     <a class="pub-title" href="https://arxiv.org/abs/2607.04375">Spatial depth characterizes probability measures</a>, <span class="pub-authors">with Alberto González-Sanz</span> <span class="pub-authors">(2026, 25 pp.)</span>
     <div class="pub-venue">Submitted</div>
+    <div class="pub-authors">Use of AI: proofreading.</div>
     <div class="pub-links"><a href="https://arxiv.org/abs/2607.04375">arXiv</a></div>
     <details class="pub-abstract"><summary>Abstract</summary><p>We solve two open problems about spatial (or geometric) quantiles and depth. First we show that in infinite dimension, the spatial distribution function and the associated spatial quantiles characterize the underlying distribution, which has been established in Koltchinski (1997) in finite dimension but remained unknown in infinite dimension. Second, and more surprisingly, we show that the spatial depth also fully characterizes probability measures, which has been an open problem even in finite dimension since the introduction of these concepts in Chaudhuri (1996) and Vardi &amp; Zhang (2000). Our results provide theoretical foundations for nonparametric depth-based statistical inference and introduce novel proof techniques to investigate these questions for other depth and quantile concepts.</p></details>
   </div>
@@ -46,7 +47,8 @@ author_profile: true
   <div>
     <a class="pub-title" href="https://arxiv.org/abs/2507.18279">Data assimilation with the 2D Navier-Stokes equations: Optimal Gaussian asymptotics for the posterior measure</a>, <span class="pub-authors">with Richard Nickl</span> <span class="pub-authors">(2026, 47 pp.)</span>
     <div class="pub-venue">Annals of Statistics 54 (5), 2352–2378</div>
-    <div class="pub-links"><a href="https://doi.org/10.1214/26-AOS2645">Journal</a> <a href="https://arxiv.org/abs/2507.18279">arXiv</a></div>
+    <div class="pub-authors">Use of AI: proofreading.</div>
+    <div class="pub-links"><a href="https://doi.org/10.1214/26-AOS2645">Journal</a> <a href="https://arxiv.org/abs/2507.18279">arXiv</a> <a href="{{ base_path }}/files/code/konen-nickl-navier-stokes-lean.zip">Lean</a></div>
     <details class="pub-abstract"><summary>Abstract</summary><p>A functional Bernstein–von Mises theorem is proved for posterior measures arising in a data assimilation problem with the two-dimensional Navier-Stokes equation where a Gaussian process prior is assigned to the initial condition of the system. The posterior measure, which provides the update in the space of all trajectories arising from a discrete sample of the (deterministic) dynamics, is shown to be approximated by a Gaussian random vector field arising from the solution to a linear parabolic PDE with Gaussian initial condition. The approximation holds in the strong sense of the supremum norm on the regression functions, showing that predicting future states of Navier-Stokes systems admits √<i>N</i>-consistent estimators even for commonly used nonparametric models. Consequences for coverage of credible bands and uncertainty quantification are discussed. A local asymptotic minimax theorem is derived that describes the lower bound for estimating the state of the nonlinear system, which is shown to be attained by the Bayesian data assimilation algorithm.</p></details>
   </div>
 </div>

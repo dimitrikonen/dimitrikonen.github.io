@@ -7,7 +7,7 @@ redirect_from:
   - /resume
 ---
 
-[Full resume](/files/konen-cv.pdf) (last updated 21 December 2026)
+[Full resume](/files/konen-cv.pdf) (last updated 22 December 2026)
 
 ## Positions
 

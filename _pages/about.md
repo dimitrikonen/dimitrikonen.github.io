@@ -10,19 +10,13 @@ redirect_from:
 
 I am a Research Associate at Université Libre de Bruxelles (ULB) in Brussels. Until August 2026, I was a Research Associate at the University of Cambridge in the group of Richard Nickl, and a Research Associate at Queens' College, Cambridge. Previously, I was a Research Fellow at the University of Warwick. I did my PhD at Université Libre de Bruxelles thanks to an Aspirant Research Fellowship from the F.R.S.-FNRS under the supervision of Davy Paindaveine.
 
-My current interests focus on
-
-* statistical foundations of machine learning methods in data assimilation
-* inference in nonlinear dynamical systems
-* Bayesian nonparametrics
-* statistical and PDE aspects of nonlinear inverse problems
-* quantiles, cdfs and depth concepts for multivariate and infinite-dimensional data
+My research is in mathematical statistics, with a focus on the foundations of data assimilation and machine learning. Broadly, I am interested in what can be learned about complex systems that evolve in time from noisy and incomplete observations, in how accurately their future can be predicted, and in the reliability of the uncertainty that Bayesian and machine learning methods report. I also work on quantiles, ranks and depth for multivariate and infinite-dimensional data.
 
 ## Recent papers
 
-* [Spatial depth characterizes probability measures](https://arxiv.org/abs/2607.04375), with Alberto González-Sanz. *Submitted*
 * [On statistical inference for non-linear dynamical systems evolving in their global attractor](https://arxiv.org/abs/2606.06018), with Richard Nickl. *Inverse Problems, to appear*
 * [Inverting the Fisher information operator in non-linear models](https://arxiv.org/abs/2601.13254). *Bernoulli, conditionally accepted*
+* [Data assimilation with the 2D Navier-Stokes equations: Optimal Gaussian asymptotics for the posterior measure](https://doi.org/10.1214/26-AOS2645), with Richard Nickl. *Annals of Statistics, 2026*
 
 [All publications](/publications/)
 

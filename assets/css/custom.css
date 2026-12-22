@@ -266,6 +266,8 @@ a.pub-title:hover { color: var(--dk-link) !important; text-decoration: underline
 .cv-table thead { display: none; }
 
 /* ---------- Changing page: menu and sidebar stay still, only the content fades ---------- */
+/* assets/js/navigate.js replaces only the content; these rules cover the cases where a full page is loaded */
+html { overflow-y: scroll; }  /* same width on short and long pages */
 @view-transition { navigation: auto; }
 .masthead { view-transition-name: site-menu; }
 .sidebar { view-transition-name: site-sidebar; }

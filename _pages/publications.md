@@ -30,7 +30,8 @@ banner_alt: "Vorticity of a simulated two-dimensional fluid flow, with a few obs
   <div>
     <a class="pub-title" href="https://arxiv.org/abs/2606.06018">On statistical inference for non-linear dynamical systems evolving in their global attractor</a>, <span class="pub-authors">with Richard Nickl</span> <span class="pub-authors">(2026, 16 pp.)</span>
     <div class="pub-venue">Inverse Problems, conditionally accepted</div>
-    <div class="pub-links"><a href="https://arxiv.org/abs/2606.06018">arXiv</a></div>
+    <div class="pub-authors">Use of AI: proofreading, Lean formalisation.</div>
+    <div class="pub-links"><a href="https://arxiv.org/abs/2606.06018">arXiv</a> <a href="{{ base_path }}/files/code/konen-nickl-attractor-lean.zip">Lean</a></div>
     <details class="pub-abstract"><summary>Abstract</summary><p>We consider a periodic scalar reaction-diffusion system over a two-dimensional domain under natural conditions on the reaction function and with initial condition <i>θ</i>. We show that on the global attractor <i>𝒜</i> of the resulting dynamical system (<i>u<sub>θ</sub></i>(<i>t</i>) : <i>t</i> &gt; 0), a reverse Poincaré inequality holds true, and that as a consequence the map <i>θ</i> ↦ <i>u<sub>θ</sub></i>(<i>t</i>) satisfies an <i>L</i><sup>2</sup>(Ω)-Lipschitz stability estimate on <i>𝒜</i> for any <i>t</i> &gt; 0 fixed. We then show that statistical recovery of an initial condition <i>θ</i> in the attractor <i>𝒜</i>, as well as prediction of the states <i>u<sub>θ</sub></i>, is possible from discrete measurements of the system at parametric 1/√<i>N</i> convergence rates.</p></details>
   </div>
 </div>

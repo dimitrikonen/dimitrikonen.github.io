@@ -19,8 +19,8 @@ banner_alt: "Vorticity of a simulated two-dimensional fluid flow, with a few obs
   <div>
     <a class="pub-title" href="https://arxiv.org/abs/2607.04375">Spatial depth characterizes probability measures</a>, <span class="pub-authors">with Alberto González-Sanz</span> <span class="pub-authors">(2026, 25 pp.)</span>
     <div class="pub-venue">Submitted</div>
-    <div class="pub-authors">Use of AI: proofreading.</div>
-    <div class="pub-links"><a href="https://arxiv.org/abs/2607.04375">arXiv</a></div>
+    <div class="pub-authors">Use of AI: proofreading, Lean formalisation.</div>
+    <div class="pub-links"><a href="https://arxiv.org/abs/2607.04375">arXiv</a> <a href="{{ base_path }}/files/code/konen-gonzalez-sanz-spatial-depth-lean.zip">Lean</a></div>
     <details class="pub-abstract"><summary>Abstract</summary><p>We solve two open problems about spatial (or geometric) quantiles and depth. First we show that in infinite dimension, the spatial distribution function and the associated spatial quantiles characterize the underlying distribution, which has been established in Koltchinski (1997) in finite dimension but remained unknown in infinite dimension. Second, and more surprisingly, we show that the spatial depth also fully characterizes probability measures, which has been an open problem even in finite dimension since the introduction of these concepts in Chaudhuri (1996) and Vardi &amp; Zhang (2000). Our results provide theoretical foundations for nonparametric depth-based statistical inference and introduce novel proof techniques to investigate these questions for other depth and quantile concepts.</p></details>
   </div>
 </div>
